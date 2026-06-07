@@ -1,0 +1,13 @@
+.transaction-form { display: flex; flex-direction: column; gap: 18px; }
+.tf-type-toggle {
+  display: flex; border-radius: var(--radius); overflow: hidden;
+  border: 1.5px solid var(--border); background: var(--gray-50);
+}
+.tf-type-option {
+  flex: 1; text-align: center; padding: 10px; font-weight: 600;
+  font-size: .875rem; cursor: pointer; transition: all var(--transition);
+  color: var(--gray-600);
+}
+.tf-type-option:first-child { border-right: 1px solid var(--border); }
+.tf-type-active-income { background: var(--success-light); color: var(--success); }
+.tf-type-active-expense { background: var(--danger-light); color: var(--danger); }

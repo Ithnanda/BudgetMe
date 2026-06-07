@@ -1,0 +1,7 @@
+.app-layout { min-height: 100vh; }
+.app-main {
+  margin-left: var(--sidebar-width);
+  margin-top: var(--navbar-height);
+  padding: 28px;
+  min-height: calc(100vh - var(--navbar-height));
+}
